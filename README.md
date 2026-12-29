@@ -12,11 +12,11 @@
 
 ## Overview
 
-This project provides a small Python interface for the `bhansalisoft/seo-rank-checker-google-keyword-rankings` Apify Actor. Supply the Actor input as a JSON object. The wrapper starts the Actor, waits for it to finish, retrieves the default dataset, and saves the returned records to a local JSON file.
+This project provides a small Python interface for the [bhansalisoft/seo-rank-checker-google-keyword-rankings](https://apify.com/bhansalisoft/seo-rank-checker-google-keyword-rankings) Apify Actor. Supply the Actor input as a JSON object. The wrapper starts the Actor, waits for it to finish, retrieves the default dataset, and saves the returned records to a local JSON file.
 
 ### Features
 
-- Run the `bhansalisoft/seo-rank-checker-google-keyword-rankings` Apify Actor.
+- Run the [bhansalisoft/seo-rank-checker-google-keyword-rankings](https://apify.com/bhansalisoft/seo-rank-checker-google-keyword-rankings) Apify Actor.
 - Pass Actor-specific parameters through an input JSON file without changing the wrapper.
 - Wait for the Actor run to finish.
 - Retrieve all available items from the default dataset.
